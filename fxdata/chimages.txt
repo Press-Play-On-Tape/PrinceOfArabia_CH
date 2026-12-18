@@ -1,0 +1,20 @@
+// Pictures only the CHGame version draws (art/, as images.txt's).
+
+namespace CHImages {
+
+    // The Press Play On Tape splash, from Regicide for CHGame (its own colours: art/splash).
+
+    image_t Splash_PPOT             = "../images/splash/Splash_PPOT.png"
+    image_t Splash_Arrow            = "../images/splash/Splash_Arrow.png"
+    image_t Splash_Spindle          = "../images/splash/Splash_Spindle.png"
+
+
+    // The HUD along the bottom of the screen: upright versions of the Arduboy's
+    // sideways health marks and float potion.
+
+    image_t HUD_Health              = "../images/hud/HUD_Health_3x5_1.png"
+    image_t HUD_Float               = "../images/hud/HUD_Float.png"
+
+}
+
+namespace_end

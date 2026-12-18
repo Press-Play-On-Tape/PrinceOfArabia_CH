@@ -1,0 +1,2655 @@
+    Title_Intro_PoP_Frame_NC[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoP_Frame_NC[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoP,   uint8_t 0, dbmMasked_last
+
+    }
+
+    Title_Intro_PoP_Frame_NCH[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoP_Frame_NCH[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoP,   uint8_t 0, dbmMasked_last
+
+    }
+
+    Title_Intro_PoP_Frame_NRC[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoP_Frame_NRC[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoP,   uint8_t 0, dbmMasked_last
+
+    }
+
+    Title_Intro_PoP_Frame_NRCH[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoP,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoP_Frame_NRCH[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoP,   uint8_t 0, dbmMasked_last
+
+    }
+
+
+    Title_Intro_PoA_Frame_NC[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoA_Frame_NC[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NC, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoA,   uint8_t 0, dbmMasked_last
+
+    }
+
+    Title_Intro_PoA_Frame_NCH[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoA_Frame_NCH[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NCH, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoA,   uint8_t 0, dbmMasked_last
+
+    }
+Title_Intro_PoA_Frame_NRC[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoA_Frame_NRC[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NRC, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoA,   uint8_t 0, dbmMasked_last
+
+    }
+
+Title_Intro_PoA_Frame_NRCH[] = {
+
+        int16_t   0,  64, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 144, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  63, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 143, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-32, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  62, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 142, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  61, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 141, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-31, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  60, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 140, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  59, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 139, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-30, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  58, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 138, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  57, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 137, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-29, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  56, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 136, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  55, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 135, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-28, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  54, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 134, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  53, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 133, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-27, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  52, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 132, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  51, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 131, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-26, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  50, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 130, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  49, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 129, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-25, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  48, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 128, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  47, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 127, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-24, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  46, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 126, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  45, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 125, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-23, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  44, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 124, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  43, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 123, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-22, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  42, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 122, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  41, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 121, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-21, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  40, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 120, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  39, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 119, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-20, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  38, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 118, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  37, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 117, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-19, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  36, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 116, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  35, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 115, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-18, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  34, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 114, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  33, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 113, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-17, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  32, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 112, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  31, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 111, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-16, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  30, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 110, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  29, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 109, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-15, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  28, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 108, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  27, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 107, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-14, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  26, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 106, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  25, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 105, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-13, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  24, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 104, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  23, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 103, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-12, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  22, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 102, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  21, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 101, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-11, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  20, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0, 100, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  19, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  99, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,-10, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  18, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  98, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  17, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  97, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -9, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  16, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  96, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  15, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  95, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -8, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  14, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  94, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  13, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  93, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -7, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  12, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  92, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  11, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  91, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -6, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,  10, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  90, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   9, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  89, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -5, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   8, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  88, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   7, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  87, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -4, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   6, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  86, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   5, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  85, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -3, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   4, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  84, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   3, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  83, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -2, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   2, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  82, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+        int16_t   0,   1, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  81, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0, -1, int24_t Title_PoA,   uint8_t 0, dbmMasked_end
+
+
+    Title_Intro_Last_PoA_Frame_NRCH[] =
+
+        int16_t   0,   0, uint24_t Title_Palace, uint8_t 0, dbmNormal
+
+        int16_t   0,  80, uint24_t Title_Menu_NRCH, uint8_t 0, dbmNormal
+        int16_t  0,  0, int24_t Title_PoA,   uint8_t 0, dbmMasked_last
+
+    }

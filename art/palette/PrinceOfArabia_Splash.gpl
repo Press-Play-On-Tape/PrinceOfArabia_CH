@@ -1,0 +1,13 @@
+GIMP Palette
+Name: Prince of Arabia Splash
+Columns: 8
+#
+  0   0   0	00 Black
+255 255 255	01 White
+  0   0 255	02 Blue
+ 37 155 255	03 LightBlue
+251   0  61	04 Red
+253 146   9	05 Orange
+255 255  10	06 Yellow
+ 15 119  64	07 DarkGreen
+255   0 255	15 Clear

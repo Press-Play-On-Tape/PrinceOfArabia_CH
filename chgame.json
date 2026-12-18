@@ -1,0 +1,27 @@
+{
+  "id": "prince-of-arabia",
+  "title": "PRINCE OF ARABIA",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Inspired by a timeless classic: escape the Sultan's dungeons, outwit the guards, the traps and your own shadow, and free the princess before the hour runs out.\n\nNeeds POA.DAT in the root of the SD card: it holds the game's levels, pictures and cut scenes.",
+  "genre": "Platformer",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {
+      "control": "D-pad",
+      "action": "Run and turn; UP climb or jump up, DOWN crouch and creep; in a fight, LEFT / RIGHT step and UP block"
+    },
+    {
+      "control": "A",
+      "action": "Jump (with LEFT / RIGHT, a running jump); crouching, pick up the sword or drink a potion; in a fight, put the sword away"
+    },
+    {
+      "control": "B",
+      "action": "Draw the sword when a guard is near, and strike; held (not in a fight), the game menu: resume, save, sound, quit"
+    },
+    {
+      "control": "START",
+      "action": "Hold 3 s: back to the CHGame menu"
+    }
+  ]
+}
